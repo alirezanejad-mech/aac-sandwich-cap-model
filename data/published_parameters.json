@@ -1,0 +1,65 @@
+{
+  "citation": {
+    "title": "Compression-after-penetration behavior of hierarchical AAC-core sandwich panels",
+    "authors": [
+      "Ehsan Pedram",
+      "Amir Taban",
+      "Ali Rezanejad",
+      "Hamed Ahmadi",
+      "Gholamhossein Liaghat",
+      "Lino Maia"
+    ],
+    "journal": "Journal of Reinforced Plastics and Composites",
+    "publisher": "SAGE Publications",
+    "published_online": "2026-12-23",
+    "doi": "10.1177/07316844261516999",
+    "url": "https://journals.sagepub.com/doi/10.1177/07316844261516999"
+  },
+  "version_of_record_abstract_metrics": {
+    "holdout_r2": 0.989,
+    "holdout_rmse": 0.021,
+    "triple_core_delamination_knockdown_reduction_pct": 30,
+    "parametric_correction_factors": [
+      "nose shape",
+      "strain rate",
+      "core density",
+      "projectile diameter",
+      "panel size"
+    ]
+  },
+  "preprint_reference_tables_ssrn_5547176": {
+    "note": "Values extracted from the SSRN preprint (https://ssrn.com/abstract=5547176). Consult the published SAGE article for the final version of record.",
+    "panel_face_area_mm2": 14400,
+    "panel_dimensions_mm": "120 x 120 x 66 (plain AAC: 60 mm thick)",
+    "aac_properties": {
+      "elastic_modulus_GPa": 2.0,
+      "compressive_strength_MPa": 2.5,
+      "shear_modulus_MPa": 0.22,
+      "poisson_ratio": 0.2
+    },
+    "eglass_epoxy_properties": {
+      "density_kg_m3": 1479.8,
+      "fiber_volume_fraction_pct": 42,
+      "out_of_plane_modulus_GPa": 4.76,
+      "in_plane_shear_modulus_GPa": 1.49,
+      "in_plane_shear_strength_MPa": 91.3,
+      "out_of_plane_compressive_strength_MPa": 28.5,
+      "in_plane_compressive_strength_MPa": 149.4
+    },
+    "specimens": [
+      {"code": "Plain AAC", "layup": "-", "interlaminar_plies": 0, "core_layers": 1, "thickness_mm": 60},
+      {"code": "GFRAAC-1", "layup": "[6]/[6]", "interlaminar_plies": 0, "core_layers": 1, "thickness_mm": 66},
+      {"code": "GFRAAC-2", "layup": "[4]/[4]/[4]", "interlaminar_plies": 1, "core_layers": 2, "thickness_mm": 66},
+      {"code": "GFRAAC-3", "layup": "[3]/[3]/[3]/[3]", "interlaminar_plies": 2, "core_layers": 3, "thickness_mm": 66}
+    ],
+    "rear_face_delamination_area_mm2_with_fixture": {
+      "indentation": {"single": 96, "double": 82, "triple": 68},
+      "impact_hvi": {"single": 80, "double": 70, "triple": 55}
+    },
+    "preprint_delamination_fit_eq2_eq3": {
+      "alpha_hat": 10.775,
+      "beta_hat": -0.131,
+      "no_intercept_r2": 0.989
+    }
+  }
+}

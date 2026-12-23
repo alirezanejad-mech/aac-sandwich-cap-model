@@ -32,9 +32,21 @@ Autoclaved aerated concrete (AAC) is a lightweight, fire-resistant, and low-carb
 | File | Description |
 | --- | --- |
 | `README.md` | Publication metadata, abstract summary, and key findings |
+| `cap_damage_model.py` | Python implementation of the semi-analytical CAP damage-reduction model (preprint Eq. 1–3) |
+| `data/published_parameters.json` | Verified metadata from SAGE/Crossref plus preprint reference calibration parameters (Tables 1–4) |
 | `CITATION.cff` | GitHub citation metadata (enables the *Cite this repository* button) |
 | `paper.bib` | BibTeX citation entry |
 | `LICENSE` | MIT License for repository metadata and documentation |
+
+## Quick Usage
+
+Run the reference model script with Python 3 (standard library only):
+
+```bash
+python cap_damage_model.py
+```
+
+> **Note on preprint vs. published version of record:** Numerical calibration constants (`alpha`, `beta`) and Table 4 C-scan areas inside `data/published_parameters.json` are sourced from the open SSRN preprint (`ssrn.com/abstract=5547176`) for reproducibility reference; all citations, author order (`Pedram, Taban, Rezanejad, Ahmadi, Liaghat, Maia`), and headline metrics (`R² = 0.989`, `RMSE = 0.021`, `30%` knockdown reduction) follow the **published SAGE Version of Record** (`10.1177/07316844261516999`).
 
 ## Citation
 
