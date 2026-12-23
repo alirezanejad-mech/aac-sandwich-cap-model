@@ -1,0 +1,40 @@
+cff-version: 1.2.0
+message: "If you reference this work, please cite the published article below."
+title: "Compression-after-penetration behavior of hierarchical AAC-core sandwich panels"
+type: software
+authors:
+  - family-names: Pedram
+    given-names: Ehsan
+  - family-names: Taban
+    given-names: Amir
+  - family-names: Rezanejad
+    given-names: Ali
+  - family-names: Ahmadi
+    given-names: Hamed
+  - family-names: Liaghat
+    given-names: Gholamhossein
+  - family-names: Maia
+    given-names: Lino
+doi: "10.1177/07316844261516999"
+url: "https://journals.sagepub.com/doi/10.1177/07316844261516999"
+preferred-citation:
+  type: article
+  title: "Compression-after-penetration behavior of hierarchical AAC-core sandwich panels"
+  authors:
+    - family-names: Pedram
+      given-names: Ehsan
+    - family-names: Taban
+      given-names: Amir
+    - family-names: Rezanejad
+      given-names: Ali
+    - family-names: Ahmadi
+      given-names: Hamed
+    - family-names: Liaghat
+      given-names: Gholamhossein
+    - family-names: Maia
+      given-names: Lino
+  journal: "Journal of Reinforced Plastics and Composites"
+  year: 2026
+  month: 12
+  doi: "10.1177/07316844261516999"
+  url: "https://journals.sagepub.com/doi/10.1177/07316844261516999"
